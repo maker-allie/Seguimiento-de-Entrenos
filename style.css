@@ -1,0 +1,119 @@
+body { 
+    font-family:   "Fugaz One", sans-serif;
+    font-size: 34px;
+    margin: 38px;
+    background-color: #91ADC8;
+    color: #37353E;
+}
+
+h1 {
+    text-align: center;
+    color: #647FBC;
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 400;
+    font-size: 38px;
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 0 auto;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+form input, form select, form button {
+    padding: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #ffffff;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+button {
+    cursor: pointer;
+    background: #AED6CF;
+    color: #ffffff;
+    border: none; 
+    border-radius: 5px;
+    font-size: 28px;
+    font-family: "Fugaz One", sans-serif;
+}
+
+button:hover{
+    background: #45a049;
+}
+
+#stats-section {
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+}
+/*--Ajustes de tamaño de letra para el formulario--*/
+/*--labels mas grandes y claros--*/
+form label{
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/*--inputs y selects mas grandes--*/
+form input, form select {
+    font-size: 28px;
+    padding: 10px;   /*un poco más de espacio interno*/
+}
+
+/*--opciones del select más grandes--*/
+form select option {
+    font-size: 28px;
+}
+
+
+
+
+/* ------------------------ */
+/* Mini bloque responsivo para móviles */
+
+/* Contenedores centrados y ajustables */
+form, table, #stats-section {
+  width: 95%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Inputs, selects y botones ocupan todo el ancho */
+form input, form select, form button {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Tabla scroll horizontal si es necesario */
+table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Media query para pantallas pequeñas */
+@media (max-width: 600px) {
+  table th, table td, input, select, button {
+    font-size: 14px;
+    padding: 5px;
+  }
+}

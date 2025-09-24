@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento de Entrenos</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
+</style>
+</head>
+<body>
+    <h1>Seguimiento de Entrenos</h1>
+
+    <section id="form-section">
+        <h2>Agregar entreno</h2>
+     <form id="entreno-form">
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" required>
+
+        <label for="tipo">Tipo:</label>
+        <select id="tipo" required>
+            <option value="">--Selecciona--</option>
+            <option value="Taekwondo">Taekwondo</option>
+            <option value="Kickboxing">Kickboxing</option>
+            <option value="Boxeo">Boxeo</option>
+            <option value="Físico">Físico</option>
+            <option value="Otro">Otro</option>
+        </select>
+
+        <label for="duracion">Duración (min):</label>
+        <input type="number" id="duracion" min="1" required>
+
+        <button type="submit">Guardar</button>
+     </form>
+    </section>
+
+    <section id="list-section">
+        <h2>Historial</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Fecha</th>
+                    <th>Tipo</th>
+                    <th>Duración</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tabla-entrenos">
+                <!--Los entrenos se insertan aqui-->
+            </tbody>
+        </table>
+    </section>
+
+    <section id="stats-section">
+        <h2>Estadísticas</h2>
+        <p>Total minutos entrenados: <span id="total-minutos">0</span></p>
+        <p>Promedio por entreno: <span id="promedio">0</span></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
