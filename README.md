@@ -31,4 +31,5 @@ Desarrollada con **HTML, CSS y JavaScript**, enfocada en ser **responsiva** para
 ## 🔹 Cómo usar
 
 1. Clonar o descargar el repositorio:
+https://github.com/maker-allie/Seguimiento-de-Entrenos.git
 
